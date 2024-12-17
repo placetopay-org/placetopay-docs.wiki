@@ -6,7 +6,7 @@ The component is available on all `MDX` formatted pages, so you do not need to i
 
 The component is available via the `Tabs` object and any children or "tabs" you need will be represented by the `Item` property of the `Tabs` object.
 
-To use this component you must cover all `Tabs.Item`s with a parent `Tabs` component.
+To use this component you must cover all `Tabs.Items` with a parent `Tabs` component.
 
 Ex:
 
